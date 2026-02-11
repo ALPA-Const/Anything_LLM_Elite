@@ -917,6 +917,11 @@ const TRANSLATIONS = {
       },
       keyboardShortcuts: "اختصارات لوحة المفاتيح",
     },
+    quickActions: {
+      createAgent: "إنشاء وكيل",
+      editWorkspace: "تعديل مساحة العمل",
+      uploadDocument: "تحميل مستند",
+    },
   },
   "keyboard-shortcuts": {
     title: "اختصارات لوحة المفاتيح",

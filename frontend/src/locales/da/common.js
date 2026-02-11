@@ -942,6 +942,11 @@ const TRANSLATIONS = {
       },
       keyboardShortcuts: "Tastaturgenveje",
     },
+    quickActions: {
+      createAgent: "Opret en agent",
+      editWorkspace: "Rediger arbejdsområdet",
+      uploadDocument: "Upload en fil",
+    },
   },
   "keyboard-shortcuts": {
     title: "Tastaturgenveje",

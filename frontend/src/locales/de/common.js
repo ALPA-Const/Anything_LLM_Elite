@@ -210,6 +210,11 @@ const TRANSLATIONS = {
       },
       keyboardShortcuts: "Tastaturkürzel",
     },
+    quickActions: {
+      createAgent: "Erstelle einen Agenten",
+      editWorkspace: "Arbeitsbereich bearbeiten",
+      uploadDocument: "Ein Dokument hochladen",
+    },
   },
   "new-workspace": {
     title: "Neuer Workspace",

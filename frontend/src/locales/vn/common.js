@@ -930,6 +930,11 @@ const TRANSLATIONS = {
       },
       keyboardShortcuts: "Phím tắt",
     },
+    quickActions: {
+      createAgent: "Tạo một đại lý",
+      editWorkspace: "Chỉnh sửa không gian làm việc",
+      uploadDocument: "Tải lên một tài liệu",
+    },
   },
   "keyboard-shortcuts": {
     title: "Phím tắt",

@@ -946,6 +946,11 @@ const TRANSLATIONS = {
       },
       keyboardShortcuts: "Сочетания клавиш",
     },
+    quickActions: {
+      createAgent: "Создать агента",
+      editWorkspace: "Редактировать рабочее пространство",
+      uploadDocument: "Загрузить документ",
+    },
   },
   "keyboard-shortcuts": {
     title: "Сочетания клавиш",

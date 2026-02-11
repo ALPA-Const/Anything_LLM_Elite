@@ -928,6 +928,11 @@ const TRANSLATIONS = {
       },
       keyboardShortcuts: "キーボードショートカット",
     },
+    quickActions: {
+      createAgent: "エージェントを作成する",
+      editWorkspace: "ワークスペースの編集",
+      uploadDocument: "ドキュメントをアップロードする",
+    },
   },
   "keyboard-shortcuts": {
     title: "キーボードショートカット",

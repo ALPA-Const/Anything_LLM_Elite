@@ -203,6 +203,11 @@ const TRANSLATIONS = {
       },
       keyboardShortcuts: "קיצורי מקלדת",
     },
+    quickActions: {
+      createAgent: "צור סוכן",
+      editWorkspace: "ערוך את סביבת העבודה",
+      uploadDocument: "העלה מסמך",
+    },
   },
   "new-workspace": {
     title: "סביבת עבודה חדשה",

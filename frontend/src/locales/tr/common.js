@@ -934,6 +934,11 @@ const TRANSLATIONS = {
       },
       keyboardShortcuts: "Klavye Kısayolları",
     },
+    quickActions: {
+      createAgent: "Bir temsilci oluşturun",
+      editWorkspace: "Çalışma Alanını Düzenle",
+      uploadDocument: "Bir belge yükleyin",
+    },
   },
   "keyboard-shortcuts": {
     title: "Klavye Kısayolları",

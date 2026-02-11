@@ -937,6 +937,11 @@ const TRANSLATIONS = {
       },
       keyboardShortcuts: "Sneltoetsen",
     },
+    quickActions: {
+      createAgent: "Maak een agent",
+      editWorkspace: "Werkruimte bewerken",
+      uploadDocument: "Upload een document",
+    },
   },
   "keyboard-shortcuts": {
     title: "Sneltoetsen",

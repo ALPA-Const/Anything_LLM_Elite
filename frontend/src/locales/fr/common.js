@@ -942,6 +942,11 @@ const TRANSLATIONS = {
       },
       keyboardShortcuts: "Raccourcis clavier",
     },
+    quickActions: {
+      createAgent: "Créer un agent",
+      editWorkspace: "Modifier l'espace de travail",
+      uploadDocument: "Télécharger un document",
+    },
   },
   "keyboard-shortcuts": {
     title: "Raccourcis clavier",

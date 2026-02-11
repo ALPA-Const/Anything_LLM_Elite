@@ -207,6 +207,11 @@ const TRANSLATIONS = {
       },
       keyboardShortcuts: "Taustiņu atvieglojumi",
     },
+    quickActions: {
+      createAgent: "Izveidot aģentu",
+      editWorkspace: "Rediģēt darba telpu",
+      uploadDocument: "August failu",
+    },
   },
   "new-workspace": {
     title: "Jauna darba telpa",
